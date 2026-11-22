@@ -52,6 +52,7 @@
     pkgs.just-lsp
     pkgs.tombi
     pkgs.rustup
+    pkgs.bash-language-server
     
     # Terminal, Editor
     pkgs.zellij
