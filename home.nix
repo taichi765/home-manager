@@ -87,6 +87,7 @@
     ".config/lazygit/config.yml".source = configs/lazygit/config.yml;
     ".config/ripgrep/ripgreprc".source = configs/ripgrep/ripgreprc;
     ".config/bash/set_ps1.sh".source = configs/bash/set_ps1.sh;
+    ".inputrc".source = configs/bash/inputrc;
   };
 
   # Home Manager can also manage your environment variables through
