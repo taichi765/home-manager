@@ -59,6 +59,7 @@
     pkgs.alacritty
     pkgs.helix
     pkgs.zed-editor
+    pkgs.clion
 
     # GUI
     pkgs.krita
