@@ -19,8 +19,11 @@
   # release notes.
   home.stateVersion = "26.05";
 
-  imports = [./git.nix ./fcitx5.nix ];
-  
+  imports = [
+    ./git.nix
+    ./fcitx5.nix
+  ];
+
   home.packages = [
     # Tools
     pkgs.ripgrep
@@ -48,7 +51,7 @@
     pkgs.git-sizer
     pkgs.actionlint
     # pkgs.gearlever: install failed at 2026/11/20
-    
+
     # Languages, LSPs
     pkgs.gopls
     pkgs.vscode-json-languageserver
@@ -59,7 +62,7 @@
     pkgs.tombi
     pkgs.rustup
     pkgs.bash-language-server
-    
+
     # Terminal, Editor
     pkgs.zellij
     pkgs.alacritty
@@ -131,6 +134,6 @@
   targets.genericLinux = {
     enable = true;
   };
-  
+
   fonts.fontconfig.enable = true;
 }
