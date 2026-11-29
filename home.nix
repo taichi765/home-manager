@@ -1,6 +1,12 @@
 { pkgs, yagiu, ... }:
 
 {
+  nixpkgs.config.allowUnfreePredicate =
+    pkg:
+    builtins.elem (pkgs.lib.getName pkg) [
+      "clion"
+      "vscode"
+    ];
   home.username = "taichi510";
   home.homeDirectory = "/home/taichi510";
 
@@ -116,6 +122,10 @@
 
   # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;
+
+  programs.vscode = {
+    enable = true;
+  };
 
   # Enable GPU (see https://nix-community.github.io/home-manager/usage/gpu-non-nixos.html#sec-usage-gpu-non-nixos)
   targets.genericLinux = {
