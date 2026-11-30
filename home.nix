@@ -132,6 +132,8 @@
     enable = true;
   };
 
+  services.gnome-keyring.enable = true;
+
   # Enable GPU (see https://nix-community.github.io/home-manager/usage/gpu-non-nixos.html#sec-usage-gpu-non-nixos)
   targets.genericLinux = {
     enable = true;
