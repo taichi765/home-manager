@@ -53,6 +53,7 @@
     pkgs.git-sizer
     pkgs.actionlint
     # pkgs.gearlever: install failed at 2026/11/20
+    pkgs.qdirstat
 
     # Languages, LSPs
     pkgs.gopls
