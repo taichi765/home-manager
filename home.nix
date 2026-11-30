@@ -46,6 +46,8 @@
     pkgs.sqlx-cli
     pkgs.lazygit
     pkgs.uv
+    pkgs.ruff
+    pkgs.ty
     pkgs.winetricks
     pkgs.sccache
     pkgs.git-sizer
