@@ -35,7 +35,7 @@
     # pkgs.mise: not latest version at 2026/10/25
     pkgs.usage
     pkgs.github-linguist
-    yagiu.packages.${pkgs.system}.default
+    # yagiu.packages.${pkgs.system}.default: go version doesn't match at 2026/11/30
     pkgs.cargo-insta
     pkgs.cargo-udeps
     # pkgs.cargo-llvm-cov: tests failed at 2026/10/25
