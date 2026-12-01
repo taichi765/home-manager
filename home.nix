@@ -6,6 +6,8 @@
     builtins.elem (pkgs.lib.getName pkg) [
       "clion"
       "vscode"
+      "chatgpt"
+      "chatgpt-primary-runtime"
     ];
   home.username = "taichi510";
   home.homeDirectory = "/home/taichi510";
@@ -54,6 +56,8 @@
     pkgs.actionlint
     # pkgs.gearlever: install failed at 2026/11/20
     pkgs.qdirstat
+    pkgs.codex
+    pkgs.chatgpt
 
     # Languages, LSPs
     pkgs.gopls
