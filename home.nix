@@ -63,6 +63,7 @@
     pkgs.qdirstat
     pkgs.codex
     pkgs.chatgpt
+    # pkgs.activitywatch: 2026/12/02時点で最新でない
 
     # Languages, LSPs
     pkgs.gopls
