@@ -69,6 +69,7 @@
     pkgs.tombi
     pkgs.rustup
     pkgs.bash-language-server
+    pkgs.clang
 
     # Terminal, Editor
     pkgs.zellij
