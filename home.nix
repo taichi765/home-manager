@@ -1,4 +1,9 @@
-{ pkgs, yagiu, ... }:
+{
+  pkgs,
+  config,
+  yagiu,
+  ...
+}:
 
 {
   nixpkgs.config.allowUnfreePredicate =
@@ -127,7 +132,7 @@
   #
   home.sessionVariables = {
     EDITOR = "hx";
-    RIPGREP_CONFIG_PATH = "/home/taichi765/.config/ripgrep/ripgreprc";
+    RIPGREP_CONFIG_PATH = "${config.xdg.configHome}/ripgrep/ripgreprc";
     SCCACHE_CACHE_SIZE = "16G";
   };
 
