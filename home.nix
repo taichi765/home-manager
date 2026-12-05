@@ -63,6 +63,8 @@
     pkgs.qdirstat
     pkgs.codex
     pkgs.chatgpt
+    pkgs.qwen-code
+    pkgs.opencode
     # pkgs.activitywatch: 2026/12/02時点で最新でない
 
     # Languages, LSPs
@@ -150,6 +152,9 @@
   };
 
   services.gnome-keyring.enable = true;
+  services.ollama = {
+    enable = true;
+  };
 
   # Enable GPU (see https://nix-community.github.io/home-manager/usage/gpu-non-nixos.html#sec-usage-gpu-non-nixos)
   targets.genericLinux = {
