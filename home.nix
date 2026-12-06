@@ -14,6 +14,10 @@
       "chatgpt"
       "chatgpt-primary-runtime"
     ];
+  nixpkgs.config.permittedInsecurePackages = [
+    "clion-2026.2.4.1"
+  ];
+
   home.username = "taichi510";
   home.homeDirectory = "/home/taichi510";
 
