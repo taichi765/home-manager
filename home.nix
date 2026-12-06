@@ -56,19 +56,12 @@
     pkgs.cargo-expand
     pkgs.sqlx-cli
     pkgs.lazygit
-    pkgs.uv
-    pkgs.ruff
-    pkgs.ty
     pkgs.winetricks
     pkgs.sccache
     pkgs.git-sizer
     pkgs.actionlint
     # pkgs.gearlever: install failed at 2026/11/20
     pkgs.qdirstat
-    pkgs.codex
-    pkgs.chatgpt
-    pkgs.qwen-code
-    pkgs.opencode
     # pkgs.activitywatch: 2026/12/02時点で最新でない
 
     # Languages, LSPs
@@ -82,6 +75,9 @@
     pkgs.rustup
     pkgs.bash-language-server
     pkgs.clang
+    pkgs.uv
+    pkgs.ruff
+    pkgs.ty
 
     # Terminal, Editor
     pkgs.zellij
@@ -103,6 +99,12 @@
     pkgs.nerd-fonts.ubuntu-mono
     pkgs.jetbrains-mono
     pkgs.d2coding
+
+    # LLM
+    pkgs.codex
+    pkgs.chatgpt
+    pkgs.qwen-code
+    pkgs.opencode
   ];
 
   home.file = {
