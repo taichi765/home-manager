@@ -63,6 +63,7 @@
     # pkgs.gearlever: install failed at 2026/11/20
     pkgs.qdirstat
     # pkgs.activitywatch: 2026/12/02時点で最新でない
+    pkgs.google-clasp
 
     # Languages, LSPs
     pkgs.gopls
