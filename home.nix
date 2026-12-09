@@ -56,6 +56,7 @@
     pkgs.cargo-expand
     pkgs.sqlx-cli
     pkgs.lazygit
+    pkgs.wine
     pkgs.winetricks
     pkgs.sccache
     pkgs.git-sizer
@@ -64,6 +65,7 @@
     pkgs.qdirstat
     # pkgs.activitywatch: 2026/12/02時点で最新でない
     pkgs.google-clasp
+    pkgs.ffmpeg
 
     # Languages, LSPs
     pkgs.gopls
@@ -79,6 +81,7 @@
     pkgs.uv
     pkgs.ruff
     pkgs.ty
+    pkgs.nodejs_26
 
     # Terminal, Editor
     pkgs.zellij
