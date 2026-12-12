@@ -82,6 +82,7 @@
     pkgs.ruff
     pkgs.ty
     pkgs.nodejs_26
+    pkgs.vscode-html-languageserver
 
     # Terminal, Editor
     pkgs.zellij
